@@ -7,4 +7,4 @@
 ##### `please download the cool, nice skript`
 ##### `i accept the uploud from the website`
 
-## `https://download-webage.glitch.me`
+## `http://homepage-download.glitch.me`
